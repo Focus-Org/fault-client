@@ -83,10 +83,14 @@ jobs:
           node-version: "22"
           registry-url: "https://registry.npmjs.org/"
           scope: "@focus-labs"
+      - name: Update npm
+        run: npm install -g npm@11
+      - name: Check versions
+        run: |
+          node --version
+          npm --version
       - run: npm ci
       - run: npm publish --provenance --access public
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
   rollback:
     needs: [release, publish]
