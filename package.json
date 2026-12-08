@@ -1,6 +1,6 @@
 {
   "name": "@focus-labs/fault-client",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Client Node.js/TypeScript (Axios) pour contacter l'API FAULT sans passer par curl.",
   "type": "module",
   "main": "index.js",
@@ -19,18 +19,18 @@
     "security": "npx eslint . --max-warnings 0 --ignore-pattern './tests/*'"
   },
   "dependencies": {
-    "axios": "^1.20.0"
+    "axios": "^1.22.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/node": "^26.6.3",
     "@typescript/native": "npm:typescript@^7.0.2",
-    "eslint": "^10.11.0",
+    "eslint": "^10.16.0",
     "eslint-plugin-security": "^4.1.0",
     "tsx": "^4.23.15",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "typescript-eslint": "^8.70.1",
-    "vitest": "^5.0.2"
+    "typescript-eslint": "^8.75.0",
+    "vitest": "^5.0.3"
   },
   "allowScripts": {
     "esbuild@0.28.2": true
